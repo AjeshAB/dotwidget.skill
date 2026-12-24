@@ -1,0 +1,12 @@
+{
+  "name": "dotwidget-skills",
+  "description": "Skills for making DotWidget home-screen widgets with Claude.",
+  "owner": { "name": "Ajesh AB", "url": "https://github.com/AjeshAB" },
+  "plugins": [
+    {
+      "name": "dotwidget",
+      "source": "./",
+      "description": "Create, change and fix DotWidget widgets, checked with the DotSpec runtime."
+    }
+  ]
+}

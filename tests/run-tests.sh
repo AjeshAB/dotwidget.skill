@@ -3,7 +3,7 @@
 # failure cases (which must fail). Needs Node.js 18+. Exit 1 if anything is not as expected.
 set -u
 here="$(cd "$(dirname "$0")" && pwd)"
-skill="$here/../dotwidget-widget-creator"
+skill="$here/../skills/dotwidget-widget-creator"
 v="$skill/scripts/validate.mjs"
 bad=0
 pass() { if node "$v" "$@" >/dev/null 2>&1; then echo "ok    $1"; else echo "WRONG $1 (expected PASS)"; node "$v" "$@"; bad=1; fi; }
