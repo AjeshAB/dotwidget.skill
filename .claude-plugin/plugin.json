@@ -1,0 +1,24 @@
+{
+  "name": "dotwidget",
+  "displayName": "DotWidget",
+  "version": "1.0.0",
+  "description": "Create, change and fix DotWidget home-screen widgets (DotSpec JavaScript), checked with the DotSpec runtime before they are handed over.",
+  "author": {
+    "name": "Ajesh AB",
+    "url": "https://github.com/AjeshAB"
+  },
+  "homepage": "https://github.com/AjeshAB/dotwidget.skill",
+  "repository": "https://github.com/AjeshAB/dotwidget.skill",
+  "license": "Apache-2.0",
+  "keywords": [
+    "dotwidget",
+    "dotspec",
+    "widgets",
+    "home-screen",
+    "android",
+    "ios"
+  ],
+  "documentationUrl": "https://github.com/AjeshAB/dotwidget.skill/blob/main/INSTALL.md",
+  "supportUrl": "https://github.com/AjeshAB/dotwidget.skill/issues",
+  "icon": "./.claude-plugin/icon.png"
+}

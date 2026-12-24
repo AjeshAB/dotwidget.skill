@@ -32,7 +32,7 @@ Code tab.
 ## Files
 
 ```
-dotwidget-widget-creator/
+skills/dotwidget-widget-creator/
   SKILL.md                     workflow, rules, validator use (126 lines)
   references/widget-api.md     full API reference
   references/patterns.md       recipes: layouts, countdowns, clocks, languages, phone data, buttons, APIs, charts, games
@@ -41,6 +41,8 @@ dotwidget-widget-creator/
   scripts/validate.mjs         the validator
   scripts/vendor/dotspec/      DotSpec runtime + checker, LICENSE, NOTICE
 tests/                         trigger, task, comparison and failure tests (run-tests.sh)
+.claude-plugin/                plugin and marketplace manifests, listing icon
+INSTALL.md                     install steps for Claude, ChatGPT, Codex, Gemini CLI and others
 ```
 
 ## Security and reliability checks
