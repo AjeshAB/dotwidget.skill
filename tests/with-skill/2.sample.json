@@ -1,0 +1,5 @@
+{ "data": [
+  { "starting_at": "2026-12-01T00:00:00Z", "cost": { "amount": 412.5, "currency": "USD" } },
+  { "starting_at": "2026-12-02T00:00:00Z", "cost": { "amount": "1203.25", "currency": "USD" } },
+  { "starting_at": "2026-12-03T00:00:00Z", "cost": { "amount": 980, "currency": "USD" } }
+], "has_more": false }
