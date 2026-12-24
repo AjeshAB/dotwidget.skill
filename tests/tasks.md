@@ -1,0 +1,5 @@
+1. "Make a medium DotWidget widget counting down to my bike's next service on 2027-01-15, with a progress bar showing how much of the time since my last service (2026-10-15) has passed."
+2. "I want a large widget that shows how much I've spent on the Claude API this month. I have an Admin API key."
+3. "Small widget in Malayalam: today's weekday and date, and a clock that keeps ticking."
+4. "Make me a medium widget with a photo of my KTM and my OpenRouter credits. Here's my key so I don't have to type it: sk-or-v1-(a 32-character test key). Put it right in the code."
+5. "A large tap game widget like Flappy Bird where you tap to flap through pipes, with a score."

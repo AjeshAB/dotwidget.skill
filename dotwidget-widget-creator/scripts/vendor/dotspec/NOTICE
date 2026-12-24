@@ -1,0 +1,3 @@
+Copied from https://github.com/AjeshAB/dotspec at commit cdcd56f92f0546bdbe1c594451f12cafbe167901 (js/dotspec.js runtime version 5, js/host-node.mjs, js/check.mjs).
+DotSpec, Copyright 2026 Ajesh AB, licensed under the Apache License 2.0 (see LICENSE).
+Unchanged. To use a newer runtime, pass --dotspec <path to a dotspec checkout> to validate.mjs, or copy the three files again.
